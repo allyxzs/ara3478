@@ -1,0 +1,33 @@
+{
+ "n": 3478,
+ "name": "Container Gardening Soil Mixer",
+ "function": "mixes soil for containers by volume: compost, drainage material, base soil and cost",
+ "palette": "#38bdf8",
+ "layout": "bench",
+ "port": 34780,
+ "defaults": [
+  60.0,
+  30.0,
+  20.0,
+  0.8
+ ],
+ "result": [
+  18.0,
+  12.0,
+  30.0,
+  48.0
+ ],
+ "inputs": [
+  "Total mix (litres)",
+  "Compost (%)",
+  "Drainage material (%)",
+  "Cost per litre"
+ ],
+ "outputs": [
+  "Compost (litres)",
+  "Drainage material (litres)",
+  "Base soil (litres)",
+  "Mix cost"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 40 H92 L84 104 H36Z\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"8\"/><path d=\"M24 40 H96\" stroke=\"#38bdf8\" stroke-width=\"9\" stroke-linecap=\"round\"/></svg>"
+}

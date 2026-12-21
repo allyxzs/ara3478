@@ -1,0 +1,10 @@
+name: ara3478
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Container Gardening Soil Mixer — mixes soil for containers by volume: compost, drainage material, base soil and cost (ARA 3478, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3478:
+    main: src/main.cr
